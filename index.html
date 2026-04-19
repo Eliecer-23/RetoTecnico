@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicacion Doom</title>
+    <link rel="stylesheet" href="DOM/style.css">
+</head>
+<body>
+
+    <h1>Crear Producto</h1>
+
+    <form id="productForm">
+
+        <input type="text" id="image" placeholder="Url de la Imagen" required>
+        <input type="text" id="title" placeholder="Titulo del Producto" required>
+        <input type="text" id="description" placeholder="Descripcion del Producto" required>
+        <input type="text" id="price" placeholder="Ingrese Precio del Producto" required>
+        <input type="text" id="discount" placeholder="Ingrese el Descuento del Producto" required>
+
+            <button type="submit">Guardar</button> 
+
+    </form>
+
+    <section id="cardsContainer"></section>
+<script src="DOM/app.js"></script> 
+</body>
+</html>

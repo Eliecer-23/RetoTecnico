@@ -1,0 +1,91 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background: white;
+    margin: 100px;
+    padding: 20px;
+    text-align: center;
+}
+
+h1{
+    color: aqua;
+}
+
+form{
+    max-width: 300px;
+    margin: 0 auto 30px;
+    display: grid;
+    gap:12px;
+    background-color: aquamarine;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgb(0,0,0,1);
+
+}
+
+
+button{
+
+    background-color: rgb(75, 209, 191);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+
+button:hover{
+    background-color: rgb(39, 90, 137);
+}
+
+
+#cardsContainer {
+  display: grid;
+  /* 'auto-fill' suele ser mejor que 'auto-fit' para evitar que 
+     una sola tarjeta se estire demasiado en pantallas grandes */
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px; /* Espacio real entre tarjetas */
+  padding: 20px;
+  max-width: 1200px; /* Centra el grupo de tarjetas en la pantalla */
+  margin: 0 auto; 
+}
+
+.card {
+  background: rgb(198, 244, 247);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease; /* Un toque de interactividad */
+  text-align: center;
+  border: 1px solid #f9bebe; /* Define mejor los bordes */
+}
+
+/* Efecto hover opcional para que se vea más profesional */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h2 {
+  margin: 10px 0 5px;
+}
+
+.card p {
+  margin: 5px 0;
+  color: #444;
+}
+
+.delete-btn {
+  margin-top: 12px;
+  background: crimson;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
